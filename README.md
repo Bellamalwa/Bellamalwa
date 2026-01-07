@@ -1,48 +1,46 @@
-Welcome to My GitHub Profile! 🚀
+# Welcome to My GitHub Profile! 🚀
 
-Hey there! I'm   Christabell, a tech entusiast passionate about data and emerging technologies.
-Here, you'll find my journey as I explore the fascinating world of data science and contribute to open source projects.
+### I'm Christabell — Data Engineer & Backend Architect
+
+A Data Engineer passionate about architecting high-performance systems and transforming massive datasets into actionable intelligence. 
+Here, you'll find my journey as I build scalable data pipelines and contribute to the world of open-source data infrastructure.
+
+![Python](https://img.shields.io/badge/python-3670A0?style=for-the-badge&logo=python&logoColor=ffdd54)
+![SQL](https://img.shields.io/badge/sql-4479A1?style=for-the-badge&logo=postgresql&logoColor=white)
+![Git](https://img.shields.io/badge/git-%23F05033.svg?style=for-the-badge&logo=git&logoColor=white)
+![SQLite](https://img.shields.io/badge/sqlite-%2307405e.svg?style=for-the-badge&logo=sqlite&logoColor=white)
+![Docker](https://img.shields.io/badge/docker-%230db7ed.svg?style=for-the-badge&logo=docker&logoColor=white)
+
+## About Me 👩‍💻
+
+* 👷🏽‍♀️ **Data-Driven:** I specialize in ETL (Extract, Transform, Load) processes, moving from "learning to code" to "engineering data at scale."
+* 💡 **Social Impact:** I believe that Data Engineering is the backbone of social change, providing the clean data necessary for impactful decision-making.
+
+## My Interests 🌟
+
+* **Data Engineering & ETL:** I’m enthusiastic about building robust pipelines. I enjoy optimizing data flow, using multi-threading for speed, and managing millions of records efficiently.
+* **Database Architecture:** Exploring the realms of SQL optimization, indexing, and relational schema design to ensure millisecond-fast querying.
+* **AI/ML Infrastructure:** I’m captivated by the "Data Ops" side of AI—ensuring models have high-quality, reliable data streams to learn from.
+
+## My Featured Projects 💼
+
+📂 **[The Goodreads ETL Vault](https://github.com/Bellamalwa/goodreads_etl_pipeline)**
+* **The Scale:** Processed **1.85 Million records** using Python.
+* **The Tech:** Multi-threaded parallel processing, SQLite indexing, and automated HTML dashboards.
+* **The Result:** Reduced ingestion time significantly through performance engineering.
 
 
-                                                      About Me 👩‍💻
 
-🎓 I'm currently pursuing a Bachelor's degree in Computer Science, and my love for coding knows no bounds.
+## Collaboration Opportunities 🤝
 
-👷🏽‍♀️ I'm constantly seeking new challenges and opportunities to expand my knowledge and skills in various domains.
+🌐 I'm always open to collaborating with like-minded developers on data-intensive projects. If you're working on data pipelines, database migrations, or open-source infrastructure, let's connect! 
 
-💡 I believe that data science is very powerful tool for social change.
+## Let's Connect! 🌐
 
+✉️ **Email:** [Bellamalwatech@gmail.com](mailto:Bellamalwatech@gmail.com)
+💼 **LinkedIn:** [Kristabel Wamalwa](https://www.linkedin.com/in/kristabel-wamalwa-ba865b219)
+🐦 **Twitter:** [@bellamalwa](http://twitter.com/bellamalwa)
 
-                                                   My Interests 🌟
-
-Software Development: I'm enthusiastic about building robust and scalable software solutions. I enjoy crafting clean code and leveraging best practices to create elegant applications.
-
-AI/ML: I'm captivated by the possibilities that AI and ML offer. Exploring the realms of data analysis, pattern recognition, and predictive modeling fascinates me.
-
-Open Source: I firmly believe in the power of collaboration and the open source community. I actively contribute to open source projects to learn from experienced developers, give back to the community, and make a positive impact.
-
-                                                   My Projects 💼
-
-
-📂 I'll be sharing my projects on this GitHub profile, ranging from personal coding experiments to open source contributions. Through my repositories, you can expect to find projects related to data analysis, AI/ML applications, and various other tech experiments.
-
-                                             Collaboration Opportunities 🤝
-
-🌐 I'm always open to collaborating with like-minded developers and contributing to exciting projects. If you're working on an interesting open source project or have any ideas you'd like to discuss, feel free to reach out to me. I'm eager to learn, grow, and make meaningful contributions to the world of software development.
-
-                                                    Let's Connect! 🌐
-
-Thank you for visiting my GitHub profile. 
-
-I'm thrilled to have you here! If you're as passionate about data, AI/ML, and open source as I am, let's connect and learn from each other. Feel free to explore my repositories, star the projects you find interesting, and don't hesitate to reach out via email or any of the social media links below.
-
-Happy coding! 💻
-
-✉️ Email: Bellamalwatech@gmail.com
-
-💼 LinkedIn: https://www.linkedin.com/in/kristabel-wamalwa-ba865b219
-
-🐦 Twitter: http://twitter.com/bellamalwa
-
+**Happy coding! 💻**
 
 
